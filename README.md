@@ -1,7 +1,7 @@
 # OpenChessTrainer
 
 Free, open-source chess opening trainer that runs 100% in your browser — no
-backend, no account, no tracking.
+backend, no account, no cookies. Visits are counted anonymously.
 
 **Live: https://openchesstrainer.com**
 
